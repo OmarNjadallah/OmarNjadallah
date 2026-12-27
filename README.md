@@ -1,6 +1,6 @@
 # Omar Jadallah
 
-**AI Builder & Vibe Coder.** I turn manual work into working software.
+**AI Builder & Vibe Coder.** I art.
 
 ### [secondshift](https://github.com/OmarNjadallah/secondshift)
 
