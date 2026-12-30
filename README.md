@@ -9,7 +9,11 @@
 </tr>
 <tr>
 <td width="50%"><a href="https://github.com/OmarNjadallah/duelna"><img src="img/duelna.webp" alt="A sports club opens as an island on the map in Duelna"></a><br><b><a href="https://github.com/OmarNjadallah/duelna">Duelna</a></b> · Runs a sports club, from booking to cash. Open source.</td>
+<td width="50%"><a href="https://github.com/OmarNjadallah/year-in-trips"><img src="img/trips.webp" alt="A small plane flies a made-up year between cities on a pixel map"></a><br><b><a href="https://github.com/OmarNjadallah/year-in-trips">Year in trips</a></b> · Your year of trips as a video, made on your own device. Your data goes to nobody.</td>
+</tr>
+<tr>
 <td width="50%"><a href="https://github.com/OmarNjadallah/guides"><img src="img/skills.webp" alt="A crooked page snaps into place, then a bug is squashed"></a><br><b><a href="https://github.com/OmarNjadallah/guides">Improve</a></b> · Skills that make any codebase better, round by round.</td>
+<td width="50%"><a href="https://github.com/OmarNjadallah/secondshift"><img src="img/secondshift.webp" alt="secondshift lists the routines it found in a made-up history"></a><br><b><a href="https://github.com/OmarNjadallah/secondshift">secondshift</a></b> · Finds what you keep repeating and automates it.</td>
 </tr>
 </table>
 
