@@ -2,6 +2,29 @@
 
 **AI Builder & Vibe Coder.** I art.
 
+<table>
+<tr>
+<td width="50%"><a href="https://playdana.fun"><img src="img/dana.webp" alt="A pearl diver sinks after an answer in Dana"></a><br><b><a href="https://playdana.fun">Dana</a></b> · Arabic trivia. The rarer your answer, the deeper you dive.</td>
+<td width="50%"><a href="https://playrahhal.com"><img src="img/rahhal.webp" alt="Dropping a pin on the world map in Rahhal"></a><br><b><a href="https://playrahhal.com">Rahhal</a></b> · Arabic geography. Five questions a day, one pin each.</td>
+</tr>
+<tr>
+<td width="50%"><a href="https://github.com/OmarNjadallah/duelna"><img src="img/duelna.webp" alt="A sports club opens as an island on the map in Duelna"></a><br><b><a href="https://github.com/OmarNjadallah/duelna">Duelna</a></b> · Runs a sports club, from booking to cash. Open source.</td>
+<td width="50%"><a href="https://github.com/OmarNjadallah/guides"><img src="img/skills.webp" alt="A crooked page snaps into place, then a bug is squashed"></a><br><b><a href="https://github.com/OmarNjadallah/guides">Improve</a></b> · Skills that make any codebase better, round by round.</td>
+</tr>
+</table>
+
+## Skills for any codebase
+
+### [Improve](https://github.com/OmarNjadallah/guides)
+
+Install once, use in every project. It sets itself up the first time.
+
+```sh
+claude plugin install improve --marketplace OmarNjadallah/guides
+```
+
+Then tell Claude Code: **"Improve the UI"** or **"Improve the code"**
+
 ### [secondshift](https://github.com/OmarNjadallah/secondshift)
 
 Finds the work you keep repeating, from your own history, and builds the scripts and agent skills to do it for you. Free and open source.
