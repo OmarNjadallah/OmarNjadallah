@@ -21,13 +21,15 @@
 
 ### [Improve](https://github.com/OmarNjadallah/guides)
 
-Install once, use in every project. It sets itself up the first time.
+Works with any AI coding tool. Small AI models play your users, get lost, and show you what to fix.
 
 ```sh
 claude plugin install improve --marketplace OmarNjadallah/guides
 ```
 
-Then tell Claude Code: **"Improve the UI"** or **"Improve the code"**
+That line is for Claude Code. [Codex, Gemini, Copilot, Cursor and others](https://github.com/OmarNjadallah/guides#install-once-for-all-your-projects) take two.
+
+Then say **"Improve the UI"** or **"Improve the code"** in any project.
 
 ### [secondshift](https://github.com/OmarNjadallah/secondshift)
 
