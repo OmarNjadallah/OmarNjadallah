@@ -13,7 +13,7 @@
 </tr>
 <tr>
 <td width="50%"><a href="https://github.com/OmarNjadallah/guides"><img src="img/skills.webp" alt="A crooked page snaps into place, then a bug is squashed"></a><br><b><a href="https://github.com/OmarNjadallah/guides">Improve</a></b> · Skills that make any codebase better, round by round.</td>
-<td width="50%"><a href="https://github.com/OmarNjadallah/secondshift"><img src="img/secondshift.webp" alt="secondshift lists the routines it found in a made-up history"></a><br><b><a href="https://github.com/OmarNjadallah/secondshift">secondshift</a></b> · Finds what you keep repeating and automates it.</td>
+<td width="50%"><a href="https://github.com/OmarNjadallah/secondshift"><img src="img/secondshift.webp" alt="A sample report: answering people takes a quarter of the time, and redesigning the work gives hours back"></a><br><b><a href="https://github.com/OmarNjadallah/secondshift">secondshift</a></b> · A consulting report on where your time goes, and how to get it back.</td>
 </tr>
 </table>
 
