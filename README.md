@@ -8,8 +8,8 @@
 <td width="50%"><a href="https://playrahhal.com"><img src="img/rahhal.webp" alt="Dropping a pin on the world map in Rahhal"></a><br><b><a href="https://playrahhal.com">Rahhal</a></b> · Arabic geography. Five questions a day, one pin each.</td>
 </tr>
 <tr>
-<td width="50%"><a href="https://cliqmee.com"><img src="img/cliqmee.webp" alt="Sara fills in an amount and a CliQ name, and gets a card to send"></a><br><b><a href="https://cliqmee.com">cliqmee</a></b> · Sharing your CliQ details in Jordan is a pain, so I built a card you can send in one link. No accounts. Cards are deleted after 30 days. Not affiliated with CliQ or any bank.</td>
-<td width="50%"><a href="https://cliqmee.com"><img src="https://cliqmee.com/totals.svg" alt="Requests made on cliqmee, JOD requested, and people"></a><br><b>cliqmee so far</b> · Live numbers.</td>
+<td width="50%" valign="top"><a href="https://cliqmee.com"><img src="img/cliqmee.webp" alt="Sara fills in an amount and a CliQ name, and gets a card to send"></a><br><b><a href="https://cliqmee.com">cliqmee</a></b> · Sharing your CliQ details in Jordan is a pain, so I built a card you can send in one link.</td>
+<td width="50%" valign="top"><a href="https://cliqmee.com"><img src="https://cliqmee.com/totals.svg" alt="Requests made on cliqmee, JOD requested, and people"></a><br><b>cliqmee so far</b> · Live numbers. No accounts, cards are deleted after 30 days. Not affiliated with CliQ or any bank.</td>
 </tr>
 <tr>
 <td width="50%"><a href="https://github.com/OmarNjadallah/duelna"><img src="img/duelna.webp" alt="A sports club opens as an island on the map in Duelna"></a><br><b><a href="https://github.com/OmarNjadallah/duelna">Duelna</a></b> · Runs a sports club, from booking to cash. Open source.</td>
